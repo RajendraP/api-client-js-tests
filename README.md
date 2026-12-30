@@ -24,6 +24,10 @@ installed archive, so install it again afterward.
 The unscoped name `api-client-js` is already registered on npm. Install the
 local archive by path, not by package name, to test this library.
 
+Mocha's `glob` and `minimatch` dependencies are temporarily overridden to
+patched major versions; revisit these overrides when Mocha updates its
+dependency ranges.
+
 ## Offline integration tests
 
 The integration suite starts a local HTTP server and checks request
